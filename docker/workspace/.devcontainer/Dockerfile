@@ -1,7 +1,7 @@
 # Two images from one file. "slim" holds what the agent process and its run-as launcher need, plus mise
 # to add toolchains on demand. "full" is the developer base, and the last stage, so it is what a build
 # with no target gets. Maven comes from its official image, which Dependabot keeps current.
-FROM maven:3.10.3-eclipse-temurin-25 AS maven
+FROM maven:3-eclipse-temurin-27 AS maven
 
 FROM debian:trixie-slim AS slim
 
